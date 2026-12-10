@@ -1,0 +1,1621 @@
+{
+  "activeHomeId": "home-2",
+  "homes": [
+    {
+      "id": "home-1",
+      "name": "Villa Carthage (Main Residence)",
+      "capacity": 29,
+      "level": 95,
+      "maxCharge": 95,
+      "reserve": 45,
+      "sellPrice": 0.45,
+      "gridPrice": 0.28,
+      "currency": "TND",
+      "solarKwp": 6.5,
+      "sunHours": 5.8,
+      "walletBalance": 157.21,
+      "batteries": [
+        {
+          "id": "bat-1",
+          "name": "B1 — Primary LFP Storage Pack",
+          "role": "primary",
+          "capacity": 12,
+          "level": 95,
+          "chemistry": "LFP (Lithium Iron Phosphate)",
+          "installDate": "2024-03-10",
+          "lifespanYears": 10,
+          "description": "Primary household storage unit powering Priority 1-4 zones. 10-Year rated design life (~4,000 cycles at 80% DoD) with automated BMS balancing.",
+          "healthSoH": 96,
+          "cyclesCount": 580
+        },
+        {
+          "id": "bat-2",
+          "name": "B2 — P2P Buffer & Support Pack",
+          "role": "buffer",
+          "capacity": 12,
+          "level": 95,
+          "chemistry": "LFP (Lithium Iron Phosphate)",
+          "installDate": "2025-01-15",
+          "lifespanYears": 10,
+          "description": "Dedicated reserve & P2P surplus buffer. Automatically supports B1 when B2 > B1 + 5% and unlocks grid injection at >= 90% SoC.",
+          "healthSoH": 99,
+          "cyclesCount": 210
+        },
+        {
+          "id": "bat-1796890245464",
+          "name": "Storage Pack #3",
+          "role": "buffer",
+          "capacity": 5,
+          "level": 95,
+          "chemistry": "LFP (Lithium Iron Phosphate)",
+          "installDate": "2026-12-10",
+          "lifespanYears": 10,
+          "description": "10-Year estimated lifespan (~3,650–4,000 daily solar cycles at 80% DoD). Standard daily cycling retains ≥70% capacity over 10 years with automated BMS protection.",
+          "healthSoH": 100,
+          "cyclesCount": 0
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone-1",
+          "name": "Vital Systems & Security",
+          "priority": 1,
+          "cutOffPercent": 0,
+          "restorePercent": 0,
+          "color": "#10b981",
+          "x": 20,
+          "y": 20,
+          "width": 340,
+          "height": 240,
+          "devices": [
+            {
+              "id": "dev-1",
+              "name": "Smart Gateway & Optical ONT",
+              "watts": 35,
+              "quantity": 2,
+              "hoursPerDay": 24
+            },
+            {
+              "id": "dev-2",
+              "name": "CCTV & Alarm Mesh Hub",
+              "watts": 50,
+              "quantity": 1,
+              "hoursPerDay": 24
+            },
+            {
+              "id": "dev-3",
+              "name": "Emergency Medical Fridge",
+              "watts": 90,
+              "quantity": 1,
+              "hoursPerDay": 18
+            }
+          ]
+        },
+        {
+          "id": "zone-2",
+          "name": "Kitchen & Refrigeration",
+          "priority": 2,
+          "cutOffPercent": 30,
+          "restorePercent": 38,
+          "color": "#06b6d4",
+          "x": 760,
+          "y": 40,
+          "width": 660,
+          "height": 240,
+          "devices": [
+            {
+              "id": "dev-4",
+              "name": "Dual Inverter Refrigerator A++",
+              "watts": 180,
+              "quantity": 1,
+              "hoursPerDay": 14
+            },
+            {
+              "id": "dev-5",
+              "name": "Induction Cooking Hob",
+              "watts": 1800,
+              "quantity": 1,
+              "hoursPerDay": 1.5
+            },
+            {
+              "id": "dev-6",
+              "name": "Dishwasher Eco Cycle",
+              "watts": 1200,
+              "quantity": 1,
+              "hoursPerDay": 1.2
+            }
+          ]
+        },
+        {
+          "id": "zone-3",
+          "name": "Living Room & Home Office",
+          "priority": 3,
+          "cutOffPercent": 40,
+          "restorePercent": 48,
+          "color": "#f59e0b",
+          "x": 20,
+          "y": 280,
+          "width": 340,
+          "height": 240,
+          "devices": [
+            {
+              "id": "dev-7",
+              "name": "Workstation PC & Dual 4K Displays",
+              "watts": 280,
+              "quantity": 1,
+              "hoursPerDay": 8
+            },
+            {
+              "id": "dev-8",
+              "name": "65\" OLED TV & Soundbar",
+              "watts": 140,
+              "quantity": 1,
+              "hoursPerDay": 5
+            },
+            {
+              "id": "dev-9",
+              "name": "Architectural LED Lighting",
+              "watts": 18,
+              "quantity": 8,
+              "hoursPerDay": 6
+            }
+          ]
+        },
+        {
+          "id": "zone-4",
+          "name": "Master Suite & Climate HVAC",
+          "priority": 4,
+          "cutOffPercent": 60,
+          "restorePercent": 70,
+          "color": "#ef4444",
+          "x": 380,
+          "y": 280,
+          "width": 340,
+          "height": 240,
+          "devices": [
+            {
+              "id": "dev-10",
+              "name": "Multi-Split AC / Heat Pump",
+              "watts": 1500,
+              "quantity": 1,
+              "hoursPerDay": 6
+            },
+            {
+              "id": "dev-11",
+              "name": "Smart Water Heater Booster",
+              "watts": 1200,
+              "quantity": 1,
+              "hoursPerDay": 2
+            },
+            {
+              "id": "dev-12",
+              "name": "EV Trickle Charger",
+              "watts": 2200,
+              "quantity": 1,
+              "hoursPerDay": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-2",
+      "name": "Sidi Bou Said Eco Haven",
+      "capacity": 20,
+      "level": 91.23,
+      "maxCharge": 95,
+      "reserve": 30,
+      "sellPrice": 0.5,
+      "gridPrice": 0.28,
+      "currency": "TND",
+      "solarKwp": 8.2,
+      "sunHours": 6.2,
+      "walletBalance": 97.7,
+      "batteries": [
+        {
+          "id": "sb-bat-1",
+          "name": "B1 — Primary Eco Pack",
+          "role": "primary",
+          "capacity": 10,
+          "level": 87.46,
+          "chemistry": "LFP (Lithium Iron Phosphate)",
+          "installDate": "2023-06-15",
+          "lifespanYears": 10,
+          "description": "10-Year rated design life (~4,000 cycles). High-efficiency stationary storage module.",
+          "healthSoH": 94,
+          "cyclesCount": 820
+        },
+        {
+          "id": "sb-bat-2",
+          "name": "B2 — Expansion P2P Buffer",
+          "role": "buffer",
+          "capacity": 10,
+          "level": 95,
+          "chemistry": "LFP (Lithium Iron Phosphate)",
+          "installDate": "2025-01-20",
+          "lifespanYears": 10,
+          "description": "10-Year rated expansion pack for increased autonomy and surplus P2P sales.",
+          "healthSoH": 99,
+          "cyclesCount": 210
+        }
+      ],
+      "zones": [
+        {
+          "id": "sb-zone-1",
+          "name": "Vital Automation & Servers",
+          "priority": 1,
+          "cutOffPercent": 0,
+          "restorePercent": 0,
+          "color": "#10b981",
+          "x": 40,
+          "y": 40,
+          "width": 340,
+          "height": 230,
+          "devices": [
+            {
+              "id": "sb-dev-1",
+              "name": "IoT Energy Gateway & Security",
+              "watts": 60,
+              "quantity": 1,
+              "hoursPerDay": 24
+            }
+          ]
+        },
+        {
+          "id": "sb-zone-2",
+          "name": "Living Space & Studio Lab",
+          "priority": 2,
+          "cutOffPercent": 35,
+          "restorePercent": 45,
+          "color": "#06b6d4",
+          "x": 410,
+          "y": 40,
+          "width": 340,
+          "height": 230,
+          "devices": [
+            {
+              "id": "sb-dev-2",
+              "name": "Studio Audio Monitors & PC",
+              "watts": 350,
+              "quantity": 1,
+              "hoursPerDay": 6
+            },
+            {
+              "id": "sb-dev-3",
+              "name": "Studio Mini-Split AC",
+              "watts": 1100,
+              "quantity": 1,
+              "hoursPerDay": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-1",
+      "homeId": "home-1",
+      "availableKwh": 14.5,
+      "pricePerKwh": 0.45,
+      "createdAt": "2026-11-29T13:09:20.644Z"
+    },
+    {
+      "id": "offer-1795962263889",
+      "homeId": "home-2",
+      "availableKwh": 12.25,
+      "pricePerKwh": 0.5,
+      "createdAt": "2026-11-29T14:24:23.889Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": "req-1796890624132",
+      "buyerAlias": "Microgrid Peer #520",
+      "kwh": 2.4,
+      "percentOfCapacity": 12,
+      "price": 1.32,
+      "pricePerKwh": 0.55,
+      "status": "open",
+      "createdAt": "2026-12-10T08:17:04.132Z"
+    },
+    {
+      "id": "req-1796890578048",
+      "buyerAlias": "Microgrid Peer #121",
+      "kwh": 0.8,
+      "percentOfCapacity": 4,
+      "price": 0.45,
+      "pricePerKwh": 0.56,
+      "status": "open",
+      "createdAt": "2026-12-10T08:16:18.048Z"
+    },
+    {
+      "id": "req-1796890531955",
+      "buyerAlias": "Microgrid Peer #217",
+      "kwh": 3.6,
+      "percentOfCapacity": 18,
+      "price": 2.09,
+      "pricePerKwh": 0.58,
+      "status": "open",
+      "createdAt": "2026-12-10T08:15:31.955Z"
+    },
+    {
+      "id": "req-1796890524941",
+      "buyerAlias": "Microgrid Peer #538",
+      "kwh": 3.2,
+      "percentOfCapacity": 16,
+      "price": 1.7,
+      "pricePerKwh": 0.53,
+      "status": "accepted",
+      "createdAt": "2026-12-10T08:15:24.942Z"
+    },
+    {
+      "id": "req-1796890485853",
+      "buyerAlias": "Microgrid Peer #975",
+      "kwh": 3.9,
+      "percentOfCapacity": 20,
+      "price": 2.03,
+      "pricePerKwh": 0.52,
+      "status": "declined",
+      "createdAt": "2026-12-10T08:14:45.853Z"
+    },
+    {
+      "id": "req-1796890279345",
+      "buyerAlias": "Microgrid Peer #841",
+      "kwh": 0.8,
+      "percentOfCapacity": 3,
+      "price": 0.4,
+      "pricePerKwh": 0.5,
+      "status": "declined",
+      "createdAt": "2026-12-10T08:11:19.345Z"
+    },
+    {
+      "id": "req-1796890207176",
+      "buyerAlias": "Microgrid Peer #354",
+      "kwh": 1.3,
+      "percentOfCapacity": 5,
+      "price": 0.65,
+      "pricePerKwh": 0.5,
+      "status": "declined",
+      "createdAt": "2026-12-10T08:10:07.176Z"
+    },
+    {
+      "id": "req-1796890161084",
+      "buyerAlias": "Microgrid Peer #359",
+      "kwh": 3.3,
+      "percentOfCapacity": 14,
+      "price": 1.72,
+      "pricePerKwh": 0.52,
+      "status": "declined",
+      "createdAt": "2026-12-10T08:09:21.084Z"
+    },
+    {
+      "id": "req-1796890114980",
+      "buyerAlias": "Microgrid Peer #294",
+      "kwh": 2.3,
+      "percentOfCapacity": 10,
+      "price": 1.1,
+      "pricePerKwh": 0.48,
+      "status": "declined",
+      "createdAt": "2026-12-10T08:08:34.980Z"
+    },
+    {
+      "id": "req-1796889649855",
+      "buyerAlias": "Microgrid Peer #107",
+      "kwh": 0.8,
+      "percentOfCapacity": 3,
+      "price": 0.42,
+      "pricePerKwh": 0.52,
+      "status": "declined",
+      "createdAt": "2026-12-10T08:00:49.855Z"
+    },
+    {
+      "id": "req-1796889603746",
+      "buyerAlias": "Microgrid Peer #993",
+      "kwh": 1.6,
+      "percentOfCapacity": 7,
+      "price": 0.86,
+      "pricePerKwh": 0.54,
+      "status": "declined",
+      "createdAt": "2026-12-10T08:00:03.746Z"
+    },
+    {
+      "id": "req-1796889557653",
+      "buyerAlias": "Microgrid Peer #340",
+      "kwh": 2.1,
+      "percentOfCapacity": 9,
+      "price": 1.11,
+      "pricePerKwh": 0.53,
+      "status": "declined",
+      "createdAt": "2026-12-10T07:59:17.653Z"
+    },
+    {
+      "id": "req-1796888922973",
+      "buyerAlias": "Microgrid Peer #325",
+      "kwh": 2,
+      "percentOfCapacity": 8,
+      "price": 1.08,
+      "pricePerKwh": 0.54,
+      "status": "declined",
+      "createdAt": "2026-12-10T07:48:42.973Z"
+    },
+    {
+      "id": "req-1796856944548",
+      "buyerAlias": "Microgrid Peer #385",
+      "kwh": 1.3,
+      "percentOfCapacity": 5,
+      "price": 0.61,
+      "pricePerKwh": 0.47,
+      "status": "declined",
+      "createdAt": "2026-12-09T22:55:44.548Z"
+    },
+    {
+      "id": "req-1796856937561",
+      "buyerAlias": "Microgrid Peer #403",
+      "kwh": 1,
+      "percentOfCapacity": 4,
+      "price": 0.44,
+      "pricePerKwh": 0.44,
+      "status": "accepted",
+      "createdAt": "2026-12-09T22:55:37.561Z"
+    },
+    {
+      "id": "req-1796856922912",
+      "buyerAlias": "Microgrid Peer #398",
+      "kwh": 1.8,
+      "percentOfCapacity": 8,
+      "price": 0.92,
+      "pricePerKwh": 0.51,
+      "status": "accepted",
+      "createdAt": "2026-12-09T22:55:22.912Z"
+    },
+    {
+      "id": "req-1796856911191",
+      "buyerAlias": "Microgrid Peer #327",
+      "kwh": 1.1,
+      "percentOfCapacity": 5,
+      "price": 0.5,
+      "pricePerKwh": 0.45,
+      "status": "accepted",
+      "createdAt": "2026-12-09T22:55:11.191Z"
+    },
+    {
+      "id": "req-1796856898459",
+      "buyerAlias": "Microgrid Peer #397",
+      "kwh": 2.7,
+      "percentOfCapacity": 11,
+      "price": 1.4,
+      "pricePerKwh": 0.52,
+      "status": "accepted",
+      "createdAt": "2026-12-09T22:54:58.459Z"
+    },
+    {
+      "id": "req-1796856314948",
+      "buyerAlias": "Microgrid Peer #934",
+      "kwh": 2.7,
+      "percentOfCapacity": 11,
+      "price": 1.43,
+      "pricePerKwh": 0.53,
+      "status": "accepted",
+      "createdAt": "2026-12-09T22:45:14.948Z"
+    },
+    {
+      "id": "req-1796856268855",
+      "buyerAlias": "Microgrid Peer #653",
+      "kwh": 2.5,
+      "percentOfCapacity": 10,
+      "price": 1.15,
+      "pricePerKwh": 0.46,
+      "status": "accepted",
+      "createdAt": "2026-12-09T22:44:28.855Z"
+    },
+    {
+      "id": "req-1796856222737",
+      "buyerAlias": "Microgrid Peer #814",
+      "kwh": 2.8,
+      "percentOfCapacity": 12,
+      "price": 1.34,
+      "pricePerKwh": 0.48,
+      "status": "accepted",
+      "createdAt": "2026-12-09T22:43:42.737Z"
+    },
+    {
+      "id": "req-1796856176653",
+      "buyerAlias": "Microgrid Peer #436",
+      "kwh": 2.9,
+      "percentOfCapacity": 12,
+      "price": 1.51,
+      "pricePerKwh": 0.52,
+      "status": "declined",
+      "createdAt": "2026-12-09T22:42:56.653Z"
+    },
+    {
+      "id": "req-1796856130560",
+      "buyerAlias": "Microgrid Peer #725",
+      "kwh": 2,
+      "percentOfCapacity": 10,
+      "price": 1.18,
+      "pricePerKwh": 0.59,
+      "status": "declined",
+      "createdAt": "2026-12-09T22:42:10.560Z"
+    },
+    {
+      "id": "req-1796856123637",
+      "buyerAlias": "Microgrid Peer #960",
+      "kwh": 2.5,
+      "percentOfCapacity": 13,
+      "price": 1.35,
+      "pricePerKwh": 0.54,
+      "status": "declined",
+      "createdAt": "2026-12-09T22:42:03.637Z"
+    },
+    {
+      "id": "req-1796856122615",
+      "buyerAlias": "Microgrid Peer #258",
+      "kwh": 1.1,
+      "percentOfCapacity": 6,
+      "price": 0.65,
+      "pricePerKwh": 0.59,
+      "status": "declined",
+      "createdAt": "2026-12-09T22:42:02.615Z"
+    },
+    {
+      "id": "req-1796666500019",
+      "buyerAlias": "Microgrid Peer #502",
+      "kwh": 3.7,
+      "percentOfCapacity": 15,
+      "price": 1.63,
+      "pricePerKwh": 0.44,
+      "status": "declined",
+      "createdAt": "2026-12-07T18:01:40.019Z"
+    },
+    {
+      "id": "req-1796666453871",
+      "buyerAlias": "Microgrid Peer #461",
+      "kwh": 0.6,
+      "percentOfCapacity": 3,
+      "price": 0.29,
+      "pricePerKwh": 0.49,
+      "status": "declined",
+      "createdAt": "2026-12-07T18:00:53.871Z"
+    },
+    {
+      "id": "req-1796666407717",
+      "buyerAlias": "Microgrid Peer #810",
+      "kwh": 1.5,
+      "percentOfCapacity": 6,
+      "price": 0.65,
+      "pricePerKwh": 0.43,
+      "status": "declined",
+      "createdAt": "2026-12-07T18:00:07.717Z"
+    },
+    {
+      "id": "req-1796666361527",
+      "buyerAlias": "Microgrid Peer #555",
+      "kwh": 2.2,
+      "percentOfCapacity": 9,
+      "price": 1.01,
+      "pricePerKwh": 0.46,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:59:21.527Z"
+    },
+    {
+      "id": "req-1796666315413",
+      "buyerAlias": "Microgrid Peer #420",
+      "kwh": 3.5,
+      "percentOfCapacity": 15,
+      "price": 1.89,
+      "pricePerKwh": 0.54,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:58:35.413Z"
+    },
+    {
+      "id": "req-1796666269287",
+      "buyerAlias": "Microgrid Peer #216",
+      "kwh": 3.9,
+      "percentOfCapacity": 16,
+      "price": 1.75,
+      "pricePerKwh": 0.45,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:57:49.287Z"
+    },
+    {
+      "id": "req-1796666223144",
+      "buyerAlias": "Microgrid Peer #877",
+      "kwh": 2.3,
+      "percentOfCapacity": 10,
+      "price": 1.03,
+      "pricePerKwh": 0.45,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:57:03.144Z"
+    },
+    {
+      "id": "req-1796665789815",
+      "buyerAlias": "Microgrid Peer #944",
+      "kwh": 3.4,
+      "percentOfCapacity": 14,
+      "price": 1.8,
+      "pricePerKwh": 0.53,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:49:49.815Z"
+    },
+    {
+      "id": "req-1796665743647",
+      "buyerAlias": "Microgrid Peer #475",
+      "kwh": 3.7,
+      "percentOfCapacity": 15,
+      "price": 1.89,
+      "pricePerKwh": 0.51,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:49:03.647Z"
+    },
+    {
+      "id": "req-1796665697481",
+      "buyerAlias": "Microgrid Peer #603",
+      "kwh": 3.7,
+      "percentOfCapacity": 15,
+      "price": 1.89,
+      "pricePerKwh": 0.51,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:48:17.481Z"
+    },
+    {
+      "id": "req-1796665651376",
+      "buyerAlias": "Microgrid Peer #131",
+      "kwh": 3.5,
+      "percentOfCapacity": 15,
+      "price": 1.5,
+      "pricePerKwh": 0.43,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:47:31.376Z"
+    },
+    {
+      "id": "req-1796665605274",
+      "buyerAlias": "Microgrid Peer #223",
+      "kwh": 1.5,
+      "percentOfCapacity": 6,
+      "price": 0.72,
+      "pricePerKwh": 0.48,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:46:45.274Z"
+    },
+    {
+      "id": "req-1796663939797",
+      "buyerAlias": "Microgrid Peer #987",
+      "kwh": 3,
+      "percentOfCapacity": 13,
+      "price": 1.29,
+      "pricePerKwh": 0.43,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:18:59.797Z"
+    },
+    {
+      "id": "req-1796663893662",
+      "buyerAlias": "Microgrid Peer #264",
+      "kwh": 2.1,
+      "percentOfCapacity": 9,
+      "price": 0.97,
+      "pricePerKwh": 0.46,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:18:13.662Z"
+    },
+    {
+      "id": "req-1796663847552",
+      "buyerAlias": "Microgrid Peer #734",
+      "kwh": 3.3,
+      "percentOfCapacity": 14,
+      "price": 1.52,
+      "pricePerKwh": 0.46,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:17:27.552Z"
+    },
+    {
+      "id": "req-1796663801451",
+      "buyerAlias": "Microgrid Peer #597",
+      "kwh": 3.7,
+      "percentOfCapacity": 15,
+      "price": 1.67,
+      "pricePerKwh": 0.45,
+      "status": "declined",
+      "createdAt": "2026-12-07T17:16:41.451Z"
+    },
+    {
+      "id": "req-1795962368163",
+      "buyerAlias": "Microgrid Peer #318",
+      "kwh": 2.1,
+      "percentOfCapacity": 9,
+      "price": 1.03,
+      "pricePerKwh": 0.49,
+      "status": "declined",
+      "createdAt": "2026-11-29T14:26:08.163Z"
+    },
+    {
+      "id": "req-1795962366704",
+      "buyerAlias": "Microgrid Peer #797",
+      "kwh": 0.9,
+      "percentOfCapacity": 4,
+      "price": 0.45,
+      "pricePerKwh": 0.5,
+      "status": "declined",
+      "createdAt": "2026-11-29T14:26:06.704Z"
+    },
+    {
+      "id": "req-1795962316022",
+      "buyerAlias": "Microgrid Peer #481",
+      "kwh": 3.8,
+      "percentOfCapacity": 16,
+      "price": 1.9,
+      "pricePerKwh": 0.5,
+      "status": "declined",
+      "createdAt": "2026-11-29T14:25:16.022Z"
+    },
+    {
+      "id": "req-1795962269900",
+      "buyerAlias": "Microgrid Peer #153",
+      "kwh": 3.5,
+      "percentOfCapacity": 15,
+      "price": 1.65,
+      "pricePerKwh": 0.47,
+      "status": "declined",
+      "createdAt": "2026-11-29T14:24:29.900Z"
+    },
+    {
+      "id": "req-1795962223811",
+      "buyerAlias": "Microgrid Peer #858",
+      "kwh": 3.5,
+      "percentOfCapacity": 15,
+      "price": 1.68,
+      "pricePerKwh": 0.48,
+      "status": "declined",
+      "createdAt": "2026-11-29T14:23:43.811Z"
+    },
+    {
+      "id": "req-1795962177058",
+      "buyerAlias": "Microgrid Peer #957",
+      "kwh": 3.8,
+      "percentOfCapacity": 16,
+      "price": 1.79,
+      "pricePerKwh": 0.47,
+      "status": "declined",
+      "createdAt": "2026-11-29T14:22:57.058Z"
+    },
+    {
+      "id": "req-1795960908614",
+      "buyerAlias": "Microgrid Peer #957",
+      "kwh": 1.9,
+      "percentOfCapacity": 8,
+      "price": 0.87,
+      "pricePerKwh": 0.46,
+      "status": "accepted",
+      "createdAt": "2026-11-29T14:01:48.614Z"
+    },
+    {
+      "id": "req-1795959732004",
+      "buyerAlias": "Microgrid Peer #666",
+      "kwh": 1.6,
+      "percentOfCapacity": 7,
+      "price": 0.86,
+      "pricePerKwh": 0.54,
+      "status": "accepted",
+      "createdAt": "2026-11-29T13:42:12.004Z"
+    },
+    {
+      "id": "req-1795959685906",
+      "buyerAlias": "Microgrid Peer #956",
+      "kwh": 2.4,
+      "percentOfCapacity": 10,
+      "price": 1.2,
+      "pricePerKwh": 0.5,
+      "status": "accepted",
+      "createdAt": "2026-11-29T13:41:25.906Z"
+    },
+    {
+      "id": "req-1795959639799",
+      "buyerAlias": "Microgrid Peer #603",
+      "kwh": 2.5,
+      "percentOfCapacity": 10,
+      "price": 1.33,
+      "pricePerKwh": 0.53,
+      "status": "accepted",
+      "createdAt": "2026-11-29T13:40:39.799Z"
+    },
+    {
+      "id": "req-1795959593714",
+      "buyerAlias": "Microgrid Peer #355",
+      "kwh": 1.1,
+      "percentOfCapacity": 5,
+      "price": 0.51,
+      "pricePerKwh": 0.46,
+      "status": "accepted",
+      "createdAt": "2026-11-29T13:39:53.715Z"
+    },
+    {
+      "id": "req-1795959547623",
+      "buyerAlias": "Microgrid Peer #685",
+      "kwh": 2.5,
+      "percentOfCapacity": 10,
+      "price": 1.17,
+      "pricePerKwh": 0.47,
+      "status": "accepted",
+      "createdAt": "2026-11-29T13:39:07.623Z"
+    },
+    {
+      "id": "req-1795959437363",
+      "buyerAlias": "Microgrid Peer #100",
+      "kwh": 3,
+      "percentOfCapacity": 13,
+      "price": 1.29,
+      "pricePerKwh": 0.43,
+      "status": "accepted",
+      "createdAt": "2026-11-29T13:37:17.363Z"
+    },
+    {
+      "id": "req-1795959391260",
+      "buyerAlias": "Microgrid Peer #663",
+      "kwh": 3.4,
+      "percentOfCapacity": 14,
+      "price": 1.56,
+      "pricePerKwh": 0.46,
+      "status": "declined",
+      "createdAt": "2026-11-29T13:36:31.260Z"
+    },
+    {
+      "id": "req-1795959345158",
+      "buyerAlias": "Microgrid Peer #532",
+      "kwh": 2.3,
+      "percentOfCapacity": 10,
+      "price": 1.22,
+      "pricePerKwh": 0.53,
+      "status": "declined",
+      "createdAt": "2026-11-29T13:35:45.158Z"
+    },
+    {
+      "id": "req-1795959299066",
+      "buyerAlias": "Microgrid Peer #793",
+      "kwh": 3.9,
+      "percentOfCapacity": 16,
+      "price": 1.87,
+      "pricePerKwh": 0.48,
+      "status": "declined",
+      "createdAt": "2026-11-29T13:34:59.066Z"
+    },
+    {
+      "id": "req-1795959137634",
+      "buyerAlias": "Microgrid Peer #828",
+      "kwh": 0.7,
+      "percentOfCapacity": 3,
+      "price": 0.3,
+      "pricePerKwh": 0.43,
+      "status": "accepted",
+      "createdAt": "2026-11-29T13:32:17.634Z"
+    },
+    {
+      "id": "req-1795957852895",
+      "buyerAlias": "Microgrid Peer #607",
+      "kwh": 3.3,
+      "percentOfCapacity": 14,
+      "price": 1.72,
+      "pricePerKwh": 0.52,
+      "status": "declined",
+      "createdAt": "2026-11-29T13:10:52.895Z"
+    },
+    {
+      "id": "req-1795957806776",
+      "buyerAlias": "Microgrid Peer #131",
+      "kwh": 3.6,
+      "percentOfCapacity": 15,
+      "price": 1.66,
+      "pricePerKwh": 0.46,
+      "status": "declined",
+      "createdAt": "2026-11-29T13:10:06.776Z"
+    },
+    {
+      "id": "req-1",
+      "buyerAlias": "Microgrid Node #402",
+      "kwh": 2.5,
+      "percentOfCapacity": 10,
+      "price": 1.13,
+      "pricePerKwh": 0.45,
+      "status": "declined",
+      "createdAt": "2026-11-29T12:57:20.644Z"
+    },
+    {
+      "id": "req-2",
+      "buyerAlias": "Anonymous Peer #891",
+      "kwh": 3,
+      "percentOfCapacity": 13,
+      "price": 1.35,
+      "pricePerKwh": 0.45,
+      "status": "declined",
+      "createdAt": "2026-11-29T13:04:20.644Z"
+    }
+  ],
+  "trades": [
+    {
+      "id": "trade-d42419e0",
+      "requestId": "req-1796890524941",
+      "sellerHomeId": "home-2",
+      "buyerAlias": "Microgrid Peer #538",
+      "kwh": 3.2,
+      "ratePerKwh": 0.53,
+      "amount": 1.7,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-12-10T08:15:28.981Z"
+    },
+    {
+      "id": "trade-6d674510",
+      "requestId": "req-1796856937561",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #403",
+      "kwh": 1,
+      "ratePerKwh": 0.44,
+      "amount": 0.44,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-12-09T22:55:43.752Z"
+    },
+    {
+      "id": "trade-0a13062f",
+      "requestId": "req-1796856922912",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #398",
+      "kwh": 1.8,
+      "ratePerKwh": 0.51,
+      "amount": 0.92,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-12-09T22:55:25.588Z"
+    },
+    {
+      "id": "trade-363d1f96",
+      "requestId": "req-1796856911191",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #327",
+      "kwh": 1.1,
+      "ratePerKwh": 0.45,
+      "amount": 0.5,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-12-09T22:55:15.721Z"
+    },
+    {
+      "id": "trade-83ae2fa5",
+      "requestId": "req-1796856898459",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #397",
+      "kwh": 2.7,
+      "ratePerKwh": 0.52,
+      "amount": 1.4,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-12-09T22:54:59.338Z"
+    },
+    {
+      "id": "trade-dc9962b9",
+      "requestId": "req-1796856222737",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #814",
+      "kwh": 2.8,
+      "ratePerKwh": 0.48,
+      "amount": 1.34,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-12-09T22:54:59.171Z"
+    },
+    {
+      "id": "trade-c109d5e8",
+      "requestId": "req-1796856268855",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #653",
+      "kwh": 2.5,
+      "ratePerKwh": 0.46,
+      "amount": 1.15,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-12-09T22:54:58.414Z"
+    },
+    {
+      "id": "trade-b56fc490",
+      "requestId": "req-1796856314948",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #934",
+      "kwh": 2.7,
+      "ratePerKwh": 0.53,
+      "amount": 1.43,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-12-09T22:54:57.105Z"
+    },
+    {
+      "id": "trade-942c20de",
+      "requestId": "req-1795959593714",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #355",
+      "kwh": 1.1,
+      "ratePerKwh": 0.46,
+      "amount": 0.51,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-11-29T14:01:49.362Z"
+    },
+    {
+      "id": "trade-d8470b8b",
+      "requestId": "req-1795959639799",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #603",
+      "kwh": 2.5,
+      "ratePerKwh": 0.53,
+      "amount": 1.33,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-11-29T14:01:49.216Z"
+    },
+    {
+      "id": "trade-b51f5d69",
+      "requestId": "req-1795959685906",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #956",
+      "kwh": 2.4,
+      "ratePerKwh": 0.5,
+      "amount": 1.2,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-11-29T14:01:49.070Z"
+    },
+    {
+      "id": "trade-f30740a5",
+      "requestId": "req-1795960908614",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #957",
+      "kwh": 1.9,
+      "ratePerKwh": 0.46,
+      "amount": 0.87,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-11-29T14:01:48.917Z"
+    },
+    {
+      "id": "trade-7e113afc",
+      "requestId": "req-1795959732004",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #666",
+      "kwh": 1.6,
+      "ratePerKwh": 0.54,
+      "amount": 0.86,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-11-29T14:01:47.231Z"
+    },
+    {
+      "id": "trade-607eb279",
+      "requestId": "req-1795959547623",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #685",
+      "kwh": 2.5,
+      "ratePerKwh": 0.47,
+      "amount": 1.17,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-11-29T13:39:09.082Z"
+    },
+    {
+      "id": "trade-730b4e44",
+      "requestId": "req-1795959437363",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #100",
+      "kwh": 3,
+      "ratePerKwh": 0.43,
+      "amount": 1.29,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-11-29T13:39:05.803Z"
+    },
+    {
+      "id": "trade-8ff60bc5",
+      "requestId": "req-1795959137634",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Microgrid Peer #828",
+      "kwh": 0.7,
+      "ratePerKwh": 0.43,
+      "amount": 0.3,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-11-29T13:32:19.799Z"
+    },
+    {
+      "id": "trade-1",
+      "requestId": "req-hist-1",
+      "sellerHomeId": "home-1",
+      "buyerAlias": "Anonymous Peer #114",
+      "kwh": 2,
+      "ratePerKwh": 0.45,
+      "amount": 0.9,
+      "type": "p2p_bid",
+      "status": "confirmed",
+      "timestamp": "2026-11-29T11:09:20.644Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1796890624132-yyzw",
+      "timestamp": "2026-12-10T08:17:04.132Z",
+      "read": false,
+      "type": "trade_request",
+      "title": "Incoming P2P Buyer Bid",
+      "message": "Microgrid Peer #520 requests 2.4 kWh for 1.32 TND.",
+      "data": {
+        "id": "req-1796890624132",
+        "buyerAlias": "Microgrid Peer #520",
+        "kwh": 2.4,
+        "percentOfCapacity": 12,
+        "price": 1.32,
+        "pricePerKwh": 0.55,
+        "status": "open",
+        "createdAt": "2026-12-10T08:17:04.132Z"
+      }
+    },
+    {
+      "id": "notif-1796890578048-5l9k",
+      "timestamp": "2026-12-10T08:16:18.048Z",
+      "read": false,
+      "type": "trade_request",
+      "title": "Incoming P2P Buyer Bid",
+      "message": "Microgrid Peer #121 requests 0.8 kWh for 0.45 TND.",
+      "data": {
+        "id": "req-1796890578048",
+        "buyerAlias": "Microgrid Peer #121",
+        "kwh": 0.8,
+        "percentOfCapacity": 4,
+        "price": 0.45,
+        "pricePerKwh": 0.56,
+        "status": "open",
+        "createdAt": "2026-12-10T08:16:18.048Z"
+      }
+    },
+    {
+      "id": "notif-1796890531955-fkcr",
+      "timestamp": "2026-12-10T08:15:31.955Z",
+      "read": false,
+      "type": "trade_request",
+      "title": "Incoming P2P Buyer Bid",
+      "message": "Microgrid Peer #217 requests 3.6 kWh for 2.09 TND.",
+      "data": {
+        "id": "req-1796890531955",
+        "buyerAlias": "Microgrid Peer #217",
+        "kwh": 3.6,
+        "percentOfCapacity": 18,
+        "price": 2.09,
+        "pricePerKwh": 0.58,
+        "status": "open",
+        "createdAt": "2026-12-10T08:15:31.955Z"
+      }
+    },
+    {
+      "id": "notif-1796890528981-jeva",
+      "timestamp": "2026-12-10T08:15:28.981Z",
+      "read": false,
+      "type": "trade_accepted",
+      "title": "P2P Trade Settled",
+      "message": "Sold 3.2 kWh to Microgrid Peer #538 for +1.70 TND."
+    },
+    {
+      "id": "notif-1796890524942-yx5c",
+      "timestamp": "2026-12-10T08:15:24.942Z",
+      "read": false,
+      "type": "trade_request",
+      "title": "Incoming P2P Buyer Bid",
+      "message": "Microgrid Peer #538 requests 3.2 kWh for 1.70 TND.",
+      "data": {
+        "id": "req-1796890524941",
+        "buyerAlias": "Microgrid Peer #538",
+        "kwh": 3.2,
+        "percentOfCapacity": 16,
+        "price": 1.7,
+        "pricePerKwh": 0.53,
+        "status": "accepted",
+        "createdAt": "2026-12-10T08:15:24.942Z"
+      }
+    },
+    {
+      "id": "notif-1796890485853-1sqn",
+      "timestamp": "2026-12-10T08:14:45.853Z",
+      "read": false,
+      "type": "trade_request",
+      "title": "Incoming P2P Buyer Bid",
+      "message": "Microgrid Peer #975 requests 3.9 kWh for 2.03 TND.",
+      "data": {
+        "id": "req-1796890485853",
+        "buyerAlias": "Microgrid Peer #975",
+        "kwh": 3.9,
+        "percentOfCapacity": 20,
+        "price": 2.03,
+        "pricePerKwh": 0.52,
+        "status": "declined",
+        "createdAt": "2026-12-10T08:14:45.853Z"
+      }
+    },
+    {
+      "id": "notif-1796890403620-mkxj",
+      "timestamp": "2026-12-10T08:13:23.620Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC reconnected — Primary SoC recovered to 80% (>= 70%)."
+    },
+    {
+      "id": "notif-1796890401616-env2",
+      "timestamp": "2026-12-10T08:13:21.616Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Living Room & Home Office",
+      "message": "Living Room & Home Office reconnected — Primary SoC recovered to 62% (>= 48%)."
+    },
+    {
+      "id": "notif-1796890399612-htgm",
+      "timestamp": "2026-12-10T08:13:19.612Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration reconnected — Primary SoC recovered to 47% (>= 38%)."
+    },
+    {
+      "id": "notif-1796890395605-yod6",
+      "timestamp": "2026-12-10T08:13:15.605Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration disconnected at 28% SoC (cut-off: 30%)."
+    },
+    {
+      "id": "notif-1796890389595-v13m",
+      "timestamp": "2026-12-10T08:13:09.595Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Living Room & Home Office",
+      "message": "Living Room & Home Office disconnected at 39% SoC (cut-off: 40%)."
+    },
+    {
+      "id": "notif-1796890389595-wvgl",
+      "timestamp": "2026-12-10T08:13:09.595Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration within 10% of cut-off (39% vs 30%)."
+    },
+    {
+      "id": "notif-1796890385578-cm6g",
+      "timestamp": "2026-12-10T08:13:05.578Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Living Room & Home Office",
+      "message": "Living Room & Home Office within 10% of cut-off (49% vs 40%)."
+    },
+    {
+      "id": "notif-1796890381570-18zj",
+      "timestamp": "2026-12-10T08:13:01.570Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC disconnected at 60% SoC (cut-off: 60%)."
+    },
+    {
+      "id": "notif-1796890379567-wvxv",
+      "timestamp": "2026-12-10T08:12:59.567Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC within 10% of cut-off (70% vs 60%)."
+    },
+    {
+      "id": "notif-1796890355523-5i3r",
+      "timestamp": "2026-12-10T08:12:35.523Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC reconnected — Primary SoC recovered to 80% (>= 70%)."
+    },
+    {
+      "id": "notif-1796890353521-8vde",
+      "timestamp": "2026-12-10T08:12:33.521Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Living Room & Home Office",
+      "message": "Living Room & Home Office reconnected — Primary SoC recovered to 62% (>= 48%)."
+    },
+    {
+      "id": "notif-1796890351516-37un",
+      "timestamp": "2026-12-10T08:12:31.516Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration reconnected — Primary SoC recovered to 47% (>= 38%)."
+    },
+    {
+      "id": "notif-1796890347499-gqan",
+      "timestamp": "2026-12-10T08:12:27.499Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration disconnected at 28% SoC (cut-off: 30%)."
+    },
+    {
+      "id": "notif-1796890341481-vijd",
+      "timestamp": "2026-12-10T08:12:21.481Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Living Room & Home Office",
+      "message": "Living Room & Home Office disconnected at 39% SoC (cut-off: 40%)."
+    },
+    {
+      "id": "notif-1796890341480-4q7c",
+      "timestamp": "2026-12-10T08:12:21.480Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration within 10% of cut-off (39% vs 30%)."
+    },
+    {
+      "id": "notif-1796890337474-ugtv",
+      "timestamp": "2026-12-10T08:12:17.474Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Living Room & Home Office",
+      "message": "Living Room & Home Office within 10% of cut-off (49% vs 40%)."
+    },
+    {
+      "id": "notif-1796890333458-kr03",
+      "timestamp": "2026-12-10T08:12:13.458Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC disconnected at 60% SoC (cut-off: 60%)."
+    },
+    {
+      "id": "notif-1796890331454-twjs",
+      "timestamp": "2026-12-10T08:12:11.454Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC within 10% of cut-off (70% vs 60%)."
+    },
+    {
+      "id": "notif-1796890307410-txc9",
+      "timestamp": "2026-12-10T08:11:47.410Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC reconnected — Primary SoC recovered to 80% (>= 70%)."
+    },
+    {
+      "id": "notif-1796890305401-ccab",
+      "timestamp": "2026-12-10T08:11:45.401Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Living Room & Home Office",
+      "message": "Living Room & Home Office reconnected — Primary SoC recovered to 62% (>= 48%)."
+    },
+    {
+      "id": "notif-1796890303397-l6z1",
+      "timestamp": "2026-12-10T08:11:43.397Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration reconnected — Primary SoC recovered to 47% (>= 38%)."
+    },
+    {
+      "id": "notif-1796890299390-23z0",
+      "timestamp": "2026-12-10T08:11:39.390Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration disconnected at 28% SoC (cut-off: 30%)."
+    },
+    {
+      "id": "notif-1796890293380-kq7i",
+      "timestamp": "2026-12-10T08:11:33.380Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Living Room & Home Office",
+      "message": "Living Room & Home Office disconnected at 39% SoC (cut-off: 40%)."
+    },
+    {
+      "id": "notif-1796890293379-n8qs",
+      "timestamp": "2026-12-10T08:11:33.379Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration within 10% of cut-off (39% vs 30%)."
+    },
+    {
+      "id": "notif-1796890289372-2a4b",
+      "timestamp": "2026-12-10T08:11:29.372Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Living Room & Home Office",
+      "message": "Living Room & Home Office within 10% of cut-off (49% vs 40%)."
+    },
+    {
+      "id": "notif-1796890285364-qb58",
+      "timestamp": "2026-12-10T08:11:25.364Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC disconnected at 60% SoC (cut-off: 60%)."
+    },
+    {
+      "id": "notif-1796890283360-68xm",
+      "timestamp": "2026-12-10T08:11:23.360Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC within 10% of cut-off (70% vs 60%)."
+    },
+    {
+      "id": "notif-1796890279345-e6xq",
+      "timestamp": "2026-12-10T08:11:19.345Z",
+      "read": false,
+      "type": "trade_request",
+      "title": "Incoming P2P Buyer Bid",
+      "message": "Microgrid Peer #841 requests 0.8 kWh for 0.40 TND.",
+      "data": {
+        "id": "req-1796890279345",
+        "buyerAlias": "Microgrid Peer #841",
+        "kwh": 0.8,
+        "percentOfCapacity": 3,
+        "price": 0.4,
+        "pricePerKwh": 0.5,
+        "status": "declined",
+        "createdAt": "2026-12-10T08:11:19.345Z"
+      }
+    },
+    {
+      "id": "notif-1796890245472-lb4r",
+      "timestamp": "2026-12-10T08:10:45.472Z",
+      "read": false,
+      "type": "battery_added",
+      "title": "Battery Pack Installed",
+      "message": "Added Storage Pack #3 (+5 kWh). Total bank: 29 kWh."
+    },
+    {
+      "id": "notif-1796890207177-f0w5",
+      "timestamp": "2026-12-10T08:10:07.177Z",
+      "read": false,
+      "type": "trade_request",
+      "title": "Incoming P2P Buyer Bid",
+      "message": "Microgrid Peer #354 requests 1.3 kWh for 0.65 TND.",
+      "data": {
+        "id": "req-1796890207176",
+        "buyerAlias": "Microgrid Peer #354",
+        "kwh": 1.3,
+        "percentOfCapacity": 5,
+        "price": 0.65,
+        "pricePerKwh": 0.5,
+        "status": "declined",
+        "createdAt": "2026-12-10T08:10:07.176Z"
+      }
+    },
+    {
+      "id": "notif-1796890195154-f2id",
+      "timestamp": "2026-12-10T08:09:55.154Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC reconnected — Primary SoC recovered to 80% (>= 70%)."
+    },
+    {
+      "id": "notif-1796890193150-py1v",
+      "timestamp": "2026-12-10T08:09:53.150Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Living Room & Home Office",
+      "message": "Living Room & Home Office reconnected — Primary SoC recovered to 61% (>= 48%)."
+    },
+    {
+      "id": "notif-1796890191147-8yeo",
+      "timestamp": "2026-12-10T08:09:51.147Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration reconnected — Primary SoC recovered to 47% (>= 38%)."
+    },
+    {
+      "id": "notif-1796890187140-puu8",
+      "timestamp": "2026-12-10T08:09:47.140Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration disconnected at 28% SoC (cut-off: 30%)."
+    },
+    {
+      "id": "notif-1796890181129-h065",
+      "timestamp": "2026-12-10T08:09:41.129Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Living Room & Home Office",
+      "message": "Living Room & Home Office disconnected at 39% SoC (cut-off: 40%)."
+    },
+    {
+      "id": "notif-1796890181129-vbkh",
+      "timestamp": "2026-12-10T08:09:41.129Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration within 10% of cut-off (39% vs 30%)."
+    },
+    {
+      "id": "notif-1796890177121-v3w1",
+      "timestamp": "2026-12-10T08:09:37.121Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Living Room & Home Office",
+      "message": "Living Room & Home Office within 10% of cut-off (49% vs 40%)."
+    },
+    {
+      "id": "notif-1796890173111-0si3",
+      "timestamp": "2026-12-10T08:09:33.111Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC disconnected at 60% SoC (cut-off: 60%)."
+    },
+    {
+      "id": "notif-1796890171100-gb2t",
+      "timestamp": "2026-12-10T08:09:31.100Z",
+      "read": false,
+      "type": "zone_warning",
+      "title": "Pre-Shed Warning: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC within 10% of cut-off (70% vs 60%)."
+    },
+    {
+      "id": "notif-1796890161084-u0n1",
+      "timestamp": "2026-12-10T08:09:21.084Z",
+      "read": false,
+      "type": "trade_request",
+      "title": "Incoming P2P Buyer Bid",
+      "message": "Microgrid Peer #359 requests 3.3 kWh for 1.72 TND.",
+      "data": {
+        "id": "req-1796890161084",
+        "buyerAlias": "Microgrid Peer #359",
+        "kwh": 3.3,
+        "percentOfCapacity": 14,
+        "price": 1.72,
+        "pricePerKwh": 0.52,
+        "status": "declined",
+        "createdAt": "2026-12-10T08:09:21.084Z"
+      }
+    },
+    {
+      "id": "notif-1796890147056-y31z",
+      "timestamp": "2026-12-10T08:09:07.056Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Master Suite & Climate HVAC",
+      "message": "Master Suite & Climate HVAC reconnected — Primary SoC recovered to 80% (>= 70%)."
+    },
+    {
+      "id": "notif-1796890145052-f9ov",
+      "timestamp": "2026-12-10T08:09:05.052Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Living Room & Home Office",
+      "message": "Living Room & Home Office reconnected — Primary SoC recovered to 61% (>= 48%)."
+    },
+    {
+      "id": "notif-1796890143049-y0zd",
+      "timestamp": "2026-12-10T08:09:03.049Z",
+      "read": false,
+      "type": "zone_restored",
+      "title": "Zone Restored: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration reconnected — Primary SoC recovered to 47% (>= 38%)."
+    },
+    {
+      "id": "notif-1796890139032-wm3t",
+      "timestamp": "2026-12-10T08:08:59.032Z",
+      "read": false,
+      "type": "zone_cut",
+      "title": "Zone Load Shed: Kitchen & Refrigeration",
+      "message": "Kitchen & Refrigeration disconnected at 28% SoC (cut-off: 30%)."
+    }
+  ]
+}

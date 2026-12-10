@@ -1,0 +1,12 @@
+{
+  "name": "smart-grid-unified",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Unified Smart Grid & Solar Microgrid OS combining real-time telemetry, CAD floor-plan control, modular battery bank, P2P energy marketplace, and STEG progressive billing.",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend test && npm --prefix frontend test"
+  }
+}
